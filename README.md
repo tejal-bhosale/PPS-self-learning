@@ -15,3 +15,5 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 - assignment1_a.c - Syntax Error Debugging
 - assignment1_b.c - Logical Error Debugging
 - assignment1_c.c - Infinite Loop Debugging
+-assignment2.c
+-assignment3.c
