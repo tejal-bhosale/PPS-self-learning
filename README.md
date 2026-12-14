@@ -17,3 +17,4 @@ Welcome to my repository for the Programming Through Problem Solving (PPS) cours
 - assignment1_c.c - Infinite Loop Debugging
 - assignment2.c -  File Writing and Reading
 - assignment3.c -  Multiple Student Record
+- assignment5.c - AI Code Documentation and Comments
